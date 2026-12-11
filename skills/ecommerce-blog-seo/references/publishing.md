@@ -22,7 +22,7 @@ Template to complete (fill in only what is known). Translate the placeholders in
 
 ```json
 {
-  "@context": "https://schema.org",
+  "@context": "[SCHEMA.ORG CONTEXT URL]",
   "@type": "Article",
   "headline": "[TITLE]",
   "datePublished": "[YYYY-MM-DD]",
@@ -33,7 +33,7 @@ Template to complete (fill in only what is known). Translate the placeholders in
 }
 ```
 
-Suggest checking the syntax with the Schema Markup Validator (validator.schema.org, a free tool that checks that the code is well formed). Do not promise any visible result in Google.
+Suggest checking the syntax with the Schema Markup Validator (a free tool that checks that the code is well formed). Do not promise any visible result in Google.
 
 ## Where to paste (confirm against the platform's current version)
 - Shopify: the blog post editor, "Search engine listing" section for title, description, and slug. JSON-LD goes in the theme or through an app; if unsure of the exact path, say so.

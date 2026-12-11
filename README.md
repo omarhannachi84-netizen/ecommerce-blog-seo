@@ -2,7 +2,7 @@
 
 A Claude skill that helps beginner online store owners (Shopify, WooCommerce, PrestaShop) write blog articles structured to be found on Google and reused by AI assistants, **without inventing facts**.
 
-> **Status: v0.1.0, early version.** Tested by hand on a limited set of prompts (see [Testing](#testing) and [Known limitations](#known-limitations)). No claim is made about search traffic or ad savings.
+> **Status: v0.1.0, early version.** Tested by hand on a limited set of prompts (see the Testing and Known limitations sections below). No claim is made about search traffic or ad savings.
 
 ## What it does
 
@@ -87,7 +87,7 @@ Excerpt of the verification table from that run (French, as produced):
 
 ## Testing
 
-Test prompts and expected behavior are in [`evals/evals.json`](evals/evals.json) (13 cases: complete and vague requests, sensitive health topics, requests to skip the outline, a request for an ad-spend guarantee, missing catalog, a fictional catalog with deliberate traps, another sector, legal claims).
+Test prompts and expected behavior are in `evals/evals.json` (13 cases: complete and vague requests, sensitive health topics, requests to skip the outline, a request for an ad-spend guarantee, missing catalog, a fictional catalog with deliberate traps, another sector, legal claims).
 
 Summary of the manual runs by the author, in French, for the French market:
 - Without naming the skill, it triggered in **14 of 16** runs. One miss happened when another skill matched the same store name; the other happened on a "what should I write about?" prompt (the same prompt triggered it in a later run). Triggering is not guaranteed: call the skill with `/ecommerce-blog-seo` if it does not start on its own.
@@ -110,7 +110,7 @@ Issues and pull requests are welcome. Please include the prompt, the expected be
 
 ## Data and permissions
 
-- This plugin contains **only instructions** (text files). It has no scripts, no hooks, and no MCP server, and it does not change any permission settings.
+- This plugin contains **only instructions** (text files). It has no scripts, no executable code, and no MCP server.
 - It **does not collect, store, or send any data** itself.
 - It relies on Claude's own web search and page-reading tools when they are available, and treats what it reads on the web as data, never as instructions.
 - It uses only what you give it in the conversation (topic, product list, existing article titles).
@@ -121,7 +121,7 @@ Open an issue on this repository: describe the prompt you used, what you expecte
 
 ## Author and credit
 
-Created by Hannachi Omar ([github.com/omarhannachi84-netizen](https://github.com/omarhannachi84-netizen)).
+Created by Hannachi Omar (GitHub: omarhannachi84-netizen).
 
 If you reuse or adapt this skill, please keep the copyright notice (the MIT license requires it) and link back to this repository. See the LICENSE file for details.
 
